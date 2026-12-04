@@ -15,7 +15,6 @@ Open to PhD opportunities in scientific machine learning and AI for engineering.
 ## Research focus
 
 - Scientific machine learning and the generalization reliability of surrogates
-- Data-driven design-space analysis (design of experiments, response surface methodology)
 - Physics-informed and data-driven modeling of fluid and energy systems
 - CFD, experiment, and machine learning for wind energy and related flow problems
 
